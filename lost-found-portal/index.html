@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Campus Lost &amp; Found Portal - Report lost items, post found belongings, and help fellow students recover their items across campus.">
+  <title>Campus Lost &amp; Found Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- A. Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#173B67"/>
+            <path d="M18 7L7 12.5L18 18L29 12.5L18 7Z" fill="#3B82F6"/>
+            <path d="M11 16V23C11 25.2 14.1 27 18 27C21.9 27 25 25.2 25 23V16L18 19.5L11 16Z" fill="#FFFFFF"/>
+            <circle cx="26.5" cy="24.5" r="4.5" fill="#22C55E" stroke="#173B67" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Campus Lost &amp; Found</strong>
+          <small>University Recovery Portal</small>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-nav="home">Home</a></li>
+          <li><a href="#browse" class="nav-link" data-nav="browse">Browse Items</a></li>
+          <li><a href="#report" class="nav-link" data-nav="report-lost" data-report-type="Lost">Report Lost</a></li>
+          <li><a href="#report" class="nav-link" data-nav="report-found" data-report-type="Found">Report Found</a></li>
+          <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- B. Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">Official Campus Community Portal</span>
+          <h1>Lost Something on Campus?</h1>
+          <p class="hero-subtitle">
+            Don't worry! Find your belongings or help someone recover theirs through our campus community.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="hero-report-lost-btn">
+              <span class="btn-icon" aria-hidden="true">&#128269;</span>
+              Report Lost Item
+            </button>
+            <button type="button" class="btn btn-accent btn-lg" id="hero-report-found-btn">
+              <span class="btn-icon" aria-hidden="true">&#10004;</span>
+              Report Found Item
+            </button>
+          </div>
+          <div class="hero-highlights">
+            <span>&#9679; Fast Campus Matching</span>
+            <span>&#9679; Direct Student Contact</span>
+            <span>&#9679; Verified Returns</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-illustration-card">
+            <svg viewBox="0 0 460 360" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+              <circle cx="230" cy="180" r="145" fill="#EFF6FF"/>
+              <circle cx="230" cy="180" r="110" fill="#DBEAFE"/>
+              <!-- Campus Building Silhouette -->
+              <rect x="115" y="135" width="230" height="125" rx="12" fill="#FFFFFF" stroke="#173B67" stroke-width="3"/>
+              <path d="M100 135L230 72L360 135H100Z" fill="#173B67"/>
+              <rect x="205" y="195" width="50" height="65" rx="6" fill="#3B82F6"/>
+              <rect x="140" y="155" width="38" height="30" rx="4" fill="#DBEAFE"/>
+              <rect x="282" y="155" width="38" height="30" rx="4" fill="#DBEAFE"/>
+              <!-- Floating Found Card -->
+              <rect x="42" y="88" width="124" height="58" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+              <circle cx="68" cy="117" r="14" fill="#DCFCE7"/>
+              <path d="M62 117L66 121L75 112" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="90" y="106" width="60" height="8" rx="4" fill="#173B67"/>
+              <rect x="90" y="121" width="42" height="6" rx="3" fill="#94A3B8"/>
+              <!-- Floating Magnifier Card -->
+              <rect x="292" y="218" width="132" height="62" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+              <circle cx="320" cy="249" r="14" fill="#FEE2E2"/>
+              <circle cx="319" cy="248" r="6" stroke="#DC2626" stroke-width="2.2"/>
+              <path d="M324 253L328 257" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="342" y="238" width="64" height="8" rx="4" fill="#173B67"/>
+              <rect x="342" y="253" width="46" height="6" rx="3" fill="#94A3B8"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Statistics Section -->
+    <section class="stats-section" aria-label="Campus Portal Statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <article class="stat-card stat-lost">
+            <div class="stat-icon" aria-hidden="true">&#128269;</div>
+            <div class="stat-info">
+              <span class="stat-value" id="stat-lost">0</span>
+              <span class="stat-label">Total Lost Items</span>
+            </div>
+          </article>
+
+          <article class="stat-card stat-found">
+            <div class="stat-icon" aria-hidden="true">&#128230;</div>
+            <div class="stat-info">
+              <span class="stat-value" id="stat-found">0</span>
+              <span class="stat-label">Total Found Items</span>
+            </div>
+          </article>
+
+          <article class="stat-card stat-returned">
+            <div class="stat-icon" aria-hidden="true">&#129309;</div>
+            <div class="stat-info">
+              <span class="stat-value" id="stat-returned">0</span>
+              <span class="stat-label">Successfully Returned Items</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E & F. Browse Items, Search & Filter Section -->
+    <section id="browse" class="section browse-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Browse Campus Items</h2>
+            <p>Search reported belongings, filter by category or location, and connect with reporters.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Item Status Tabs">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="all">All Items</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="Lost">Lost Items</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="Found">Found Items</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="Returned">Returned Items</button>
+          </div>
+        </div>
+
+        <!-- F. Search and Filters -->
+        <div class="filter-bar">
+          <div class="search-box">
+            <label for="search-input" class="sr-only">Search items by name or description</label>
+            <input type="search" id="search-input" placeholder="Search by item name or description..." autocomplete="off">
+          </div>
+
+          <div class="filter-controls">
+            <div class="filter-group">
+              <label for="filter-category" class="sr-only">Filter by Category</label>
+              <select id="filter-category">
+                <option value="all">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Documents">Documents</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Books">Books</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Others">Others</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-status" class="sr-only">Filter by Status</label>
+              <select id="filter-status">
+                <option value="all">All Statuses</option>
+                <option value="Lost">Lost</option>
+                <option value="Found">Found</option>
+                <option value="Returned">Returned</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-location" class="sr-only">Filter by Location</label>
+              <select id="filter-location">
+                <option value="all">All Locations</option>
+              </select>
+            </div>
+
+            <button type="button" id="clear-filters-btn" class="btn btn-outline">Clear Filters</button>
+          </div>
+        </div>
+
+        <div class="results-meta" id="results-meta"></div>
+
+        <!-- Cards Grid -->
+        <div id="items-grid" class="items-grid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state hidden">
+          <div class="empty-icon" aria-hidden="true">&#128270;</div>
+          <h3>No matching items found</h3>
+          <p>Try adjusting your search keywords, category, or status filters, or report a new item below.</p>
+          <button type="button" id="empty-clear-btn" class="btn btn-primary">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Report Lost / Found Item Form Section -->
+    <section id="report" class="section report-section">
+      <div class="container">
+        <div class="report-wrapper">
+          <div class="report-intro">
+            <span class="section-tag">Submit a Report</span>
+            <h2 id="form-heading">Report a Lost or Found Item</h2>
+            <p>
+              Provide accurate details so fellow students can identify the item quickly. All fields marked with <span class="required">*</span> are required.
+            </p>
+            <div class="report-type-switcher" role="group" aria-label="Report Type">
+              <button type="button" class="type-switch-btn active" id="switch-lost-btn" data-type="Lost">
+                <span class="dot dot-lost"></span> Report Lost Item
+              </button>
+              <button type="button" class="type-switch-btn" id="switch-found-btn" data-type="Found">
+                <span class="dot dot-found"></span> Report Found Item
+              </button>
+            </div>
+          </div>
+
+          <form id="report-form" class="report-form" novalidate>
+            <input type="hidden" id="report-type" name="reportType" value="Lost">
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="item-name">Item Name <span class="required">*</span></label>
+                <input type="text" id="item-name" name="itemName" placeholder="e.g., Black Leather Wallet" maxlength="80" required>
+                <span class="error-msg" id="error-item-name"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="item-category">Category <span class="required">*</span></label>
+                <select id="item-category" name="category" required>
+                  <option value="">Select a category</option>
+                  <option value="Electronics">Electronics</option>
+                  <option value="Documents">Documents</option>
+                  <option value="Accessories">Accessories</option>
+                  <option value="Books">Books</option>
+                  <option value="Clothing">Clothing</option>
+                  <option value="Others">Others</option>
+                </select>
+                <span class="error-msg" id="error-item-category"></span>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="item-description">Description <span class="required">*</span></label>
+                <textarea id="item-description" name="description" rows="3" placeholder="Describe color, brand, unique marks, or contents..." maxlength="500" required></textarea>
+                <span class="error-msg" id="error-item-description"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="item-location">Location on Campus <span class="required">*</span></label>
+                <input type="text" id="item-location" name="location" list="campus-locations" placeholder="e.g., Central Library" maxlength="80" required>
+                <datalist id="campus-locations">
+                  <option value="Central Library"></option>
+                  <option value="Cafeteria"></option>
+                  <option value="Academic Block"></option>
+                  <option value="Sports Ground"></option>
+                  <option value="Computer Lab"></option>
+                  <option value="Parking Area"></option>
+                </datalist>
+                <span class="error-msg" id="error-item-location"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="item-date">Date <span class="required">*</span></label>
+                <input type="date" id="item-date" name="date" required>
+                <span class="error-msg" id="error-item-date"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-name">Contact Name <span class="required">*</span></label>
+                <input type="text" id="contact-name" name="contactName" placeholder="Your full name" maxlength="60" required>
+                <span class="error-msg" id="error-contact-name"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Email Address <span class="required">*</span></label>
+                <input type="email" id="contact-email" name="contactEmail" placeholder="student@university.edu" required>
+                <span class="error-msg" id="error-contact-email"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="contact-phone" name="contactPhone" placeholder="e.g., 9876543210" required>
+                <span class="error-msg" id="error-contact-phone"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="item-image">Item Image (Optional, JPG/PNG/WebP, max 2 MB)</label>
+                <input type="file" id="item-image" name="itemImage" accept="image/jpeg,image/png,image/webp,image/gif">
+                <span class="error-msg" id="error-item-image"></span>
+                <div id="image-preview-wrap" class="image-preview-wrap hidden">
+                  <img id="image-preview" src="" alt="Selected item preview">
+                  <button type="button" id="remove-image-btn" class="btn-link">Remove image</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg" id="submit-report-btn">Submit Lost Report</button>
+              <button type="reset" class="btn btn-outline" id="reset-form-btn">Clear Form</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-header">
+          <span class="section-tag">About the Portal</span>
+          <h2>Helping Our Campus Reconnect With Lost Belongings</h2>
+          <p>
+            The Campus Lost &amp; Found Portal is a student-centered digital noticeboard designed to replace scattered social media posts and physical noticeboards with one unified, searchable campus platform.
+          </p>
+        </div>
+
+        <div class="workflow-grid">
+          <article class="workflow-card">
+            <span class="step-num">01</span>
+            <h3>Report</h3>
+            <p>Quickly log a lost or found item with location, date, description, and optional photo.</p>
+          </article>
+          <article class="workflow-card">
+            <span class="step-num">02</span>
+            <h3>Search</h3>
+            <p>Filter reports by category, status, campus location, or keywords in seconds.</p>
+          </article>
+          <article class="workflow-card">
+            <span class="step-num">03</span>
+            <h3>Contact</h3>
+            <p>View item details and reach out directly to the reporter via email or phone.</p>
+          </article>
+          <article class="workflow-card">
+            <span class="step-num">04</span>
+            <h3>Return</h3>
+            <p>Verify ownership and mark the item as Returned to keep campus records accurate.</p>
+          </article>
+        </div>
+
+        <div class="benefits-box">
+          <h3>Benefits for the Campus Community</h3>
+          <ul class="benefits-list">
+            <li>Reduces stress and time spent searching across departments and hostels.</li>
+            <li>Encourages honesty, trust, and mutual help among students and faculty.</li>
+            <li>Maintains a transparent, real-time record of active and returned items.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Campus Lost &amp; Found Portal</h3>
+        <p>Project: Lost and Found Portal for Campus</p>
+        <p class="footer-group">Group Number: 15</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#browse">Browse Items</a></li>
+          <li><a href="#report">Report Item</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-meta">
+        <h4>Campus Support</h4>
+        <p>Available 24/7 for students &amp; staff.</p>
+        <p class="copyright">&copy; <span id="footer-year">2026</span> Campus Lost &amp; Found Portal. Group 15. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reusable Card Template (Prashant Singh - Components, Props & Lists) -->
+  <template id="item-card-template">
+    <article class="item-card">
+      <div class="card-media">
+        <img class="card-img" src="" alt="">
+        <span class="status-badge"></span>
+      </div>
+      <div class="card-body">
+        <div class="card-meta-top">
+          <span class="category-chip"></span>
+          <span class="card-date"></span>
+        </div>
+        <h3 class="card-title"></h3>
+        <p class="card-desc"></p>
+        <div class="card-location">
+          <span aria-hidden="true">&#128205;</span>
+          <span class="location-text"></span>
+        </div>
+      </div>
+      <div class="card-footer">
+        <button type="button" class="btn btn-primary btn-sm view-details-btn">View Details</button>
+        <button type="button" class="btn btn-success-outline btn-sm mark-returned-btn">Mark as Returned</button>
+      </div>
+    </article>
+  </template>
+
+  <!-- G. Item Details Modal -->
+  <div id="item-details-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-item-title">
+    <div class="modal-backdrop" data-close-modal="details"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="close-details-modal" aria-label="Close item details">&times;</button>
+      <div class="modal-content-grid">
+        <div class="modal-image-wrap">
+          <img id="modal-item-image" src="" alt="">
+        </div>
+        <div class="modal-info">
+          <div class="modal-badges">
+            <span id="modal-item-type" class="status-badge"></span>
+            <span id="modal-item-status" class="status-badge"></span>
+            <span id="modal-item-category" class="category-chip"></span>
+          </div>
+          <h3 id="modal-item-title"></h3>
+          <p id="modal-item-description" class="modal-desc"></p>
+
+          <dl class="modal-details-list">
+            <div>
+              <dt>Location</dt>
+              <dd id="modal-item-location"></dd>
+            </div>
+            <div>
+              <dt>Date</dt>
+              <dd id="modal-item-date"></dd>
+            </div>
+            <div>
+              <dt>Reported By</dt>
+              <dd id="modal-contact-name"></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a id="modal-contact-email" href="#"></a></dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a id="modal-contact-phone" href="#"></a></dd>
+            </div>
+          </dl>
+
+          <div class="modal-actions">
+            <button type="button" id="modal-mark-returned-btn" class="btn btn-success">Mark as Returned</button>
+            <button type="button" id="modal-close-btn" class="btn btn-outline">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- H. Mark as Returned Confirmation Modal -->
+  <div id="confirm-return-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-backdrop" data-close-modal="confirm"></div>
+    <div class="modal-dialog modal-dialog-sm">
+      <button type="button" class="modal-close" id="close-confirm-modal" aria-label="Close confirmation dialog">&times;</button>
+      <div class="confirm-body">
+        <div class="confirm-icon" aria-hidden="true">&#10004;</div>
+        <h3 id="confirm-modal-title">Confirm Item Return</h3>
+        <p>Are you sure this item has been successfully returned?</p>
+        <p id="confirm-item-name" class="confirm-item-label"></p>
+        <div class="confirm-actions">
+          <button type="button" id="cancel-return-btn" class="btn btn-outline">Cancel</button>
+          <button type="button" id="confirm-return-btn" class="btn btn-success">Yes, Mark as Returned</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modular ES6 Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

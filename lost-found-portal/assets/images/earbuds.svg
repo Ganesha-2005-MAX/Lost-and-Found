@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#F8FAFC"/>
+  <rect x="135" y="65" width="130" height="115" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+  <line x1="135" y1="108" x2="265" y2="108" stroke="#CBD5E1" stroke-width="3"/>
+  <rect x="175" y="96" width="50" height="8" rx="4" fill="#94A3B8"/>
+  <circle cx="200" cy="142" r="5" fill="#22C55E"/>
+  <text x="200" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#475569">Wireless Earbuds</text>
+</svg>

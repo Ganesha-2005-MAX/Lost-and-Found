@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#FEFCE8"/>
+  <rect x="130" y="48" width="140" height="154" rx="10" fill="#173B67"/>
+  <rect x="142" y="48" width="12" height="154" fill="#0F294A"/>
+  <rect x="168" y="76" width="84" height="36" rx="4" fill="#FFFFFF"/>
+  <line x1="178" y1="90" x2="242" y2="90" stroke="#173B67" stroke-width="3"/>
+  <line x1="178" y1="100" x2="226" y2="100" stroke="#94A3B8" stroke-width="3"/>
+  <text x="200" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#475569">Mathematics Notebook</text>
+</svg>

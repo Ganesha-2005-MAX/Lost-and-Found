@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#F1F5F9"/>
+  <rect x="150" y="68" width="100" height="72" rx="12" fill="#334155"/>
+  <path d="M250 104h38c14 0 22 8 22 22s-8 22-22 22h-90" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  <rect x="112" y="92" width="38" height="24" rx="4" fill="#64748B"/>
+  <rect x="92" y="97" width="20" height="4" rx="2" fill="#94A3B8"/>
+  <rect x="92" y="107" width="20" height="4" rx="2" fill="#94A3B8"/>
+  <text x="200" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#475569">Laptop Charger</text>
+</svg>

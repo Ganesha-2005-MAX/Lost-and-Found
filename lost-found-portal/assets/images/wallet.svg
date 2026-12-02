@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#F1F5F9"/>
+  <rect x="95" y="65" width="210" height="130" rx="16" fill="#1E293B"/>
+  <rect x="95" y="85" width="210" height="18" fill="#0F172A"/>
+  <rect x="225" y="115" width="85" height="44" rx="10" fill="#334155"/>
+  <circle cx="250" cy="137" r="8" fill="#94A3B8"/>
+  <text x="200" y="228" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#475569">Leather Wallet</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#F1F5F9"/>
+  <rect x="140" y="65" width="120" height="110" rx="16" fill="#E2E8F0"/>
+  <circle cx="176" cy="102" r="12" fill="#94A3B8"/>
+  <path d="M150 158l34-34 24 22 18-16 24 28H150z" fill="#94A3B8"/>
+  <text x="200" y="212" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#64748B">No Image Provided</text>
+</svg>
