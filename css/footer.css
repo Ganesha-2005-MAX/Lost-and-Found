@@ -1,0 +1,50 @@
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.footer {
+  background-color: var(--navy-dark);
+  color: #CBD5E1;
+  padding: 3rem 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 1fr;
+  gap: 2rem;
+}
+
+.footer h3,
+.footer h4 {
+  color: var(--white);
+  margin-bottom: 0.75rem;
+}
+
+.footer-group {
+  margin-top: 0.4rem;
+  color: #93C5FD;
+  font-weight: 600;
+}
+
+.footer-links ul {
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.footer-links a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+.copyright {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #94A3B8;
+}
+
+@media (max-width: 960px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
