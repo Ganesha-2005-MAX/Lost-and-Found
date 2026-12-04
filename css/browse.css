@@ -1,3 +1,9 @@
+/* ==========================================================================
+   Author: Prashant Singh (24SCSE1010927)
+   Module: Components, Props & Lists
+   Responsibility: Reusable item cards, dynamic item lists, tabs & filters UI
+   ========================================================================== */
+
 .section-header {
   display: flex;
   flex-wrap: wrap;

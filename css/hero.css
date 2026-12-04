@@ -1,3 +1,9 @@
+/* ==========================================================================
+   Author: Dipanshu (24SCSE1011376)
+   Module: Layout, Styling & Summary
+   Responsibility: Hero banner & dynamic statistics summary cards
+   ========================================================================== */
+
 .hero {
   background: linear-gradient(135deg, #FFFFFF 0%, #EFF6FF 65%, #DBEAFE 100%);
   padding: 4.5rem 0 5rem;

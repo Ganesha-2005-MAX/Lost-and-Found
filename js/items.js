@@ -1,3 +1,10 @@
+/**
+ * items.js
+ * Author: Prashant Singh (24SCSE1010927)
+ * Module: Components, Props & Lists
+ * Responsibility: Reusable item cards, dynamic item lists and rendering.
+ */
+
 const DEFAULT_IMAGE = 'assets/images/placeholder.svg';
 
 /**

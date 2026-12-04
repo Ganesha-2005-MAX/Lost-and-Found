@@ -1,3 +1,9 @@
+/* ==========================================================================
+   Author: Dipanshu (24SCSE1011376)
+   Module: Layout, Styling & Summary
+   Responsibility: Base styles, CSS variables, reset & shared button components
+   ========================================================================== */
+
 :root {
   --navy: #173B67;
   --navy-dark: #0F294A;

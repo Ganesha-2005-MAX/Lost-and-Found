@@ -1,3 +1,9 @@
+/* ==========================================================================
+   Author: Ganesh (24SCSE1010229)
+   Module: Forms & Validation
+   Responsibility: Lost/Found reporting form, type switcher & validation styles
+   ========================================================================== */
+
 .report-section {
   background: linear-gradient(180deg, #F1F5F9 0%, #FFFFFF 100%);
   border-top: 1px solid var(--border);

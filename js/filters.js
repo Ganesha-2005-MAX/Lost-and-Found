@@ -1,4 +1,11 @@
 /**
+ * filters.js
+ * Author: Harshit Kumar (24SCSE1010440)
+ * Module: State & Event Logic
+ * Responsibility: Search, category filtering, status/location filtering.
+ */
+
+/**
  * Search items by name or description (case-insensitive).
  * @param {Array<Object>} items
  * @param {string} query

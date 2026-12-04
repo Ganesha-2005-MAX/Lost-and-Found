@@ -1,3 +1,9 @@
+/* ==========================================================================
+   Author: Dipanshu (24SCSE1011376)
+   Module: Layout, Styling & Summary
+   Responsibility: Item details modal, confirmation popup & toast notifications
+   ========================================================================== */
+
 .modal {
   position: fixed;
   inset: 0;

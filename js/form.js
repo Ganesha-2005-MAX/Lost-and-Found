@@ -1,3 +1,10 @@
+/**
+ * form.js
+ * Author: Ganesh (24SCSE1010229)
+ * Module: Forms & Validation
+ * Responsibility: Lost/Found reporting forms and input validation.
+ */
+
 const ALLOWED_IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 const MAX_IMAGE_BYTES = 2 * 1024 * 1024; // 2 MB
 

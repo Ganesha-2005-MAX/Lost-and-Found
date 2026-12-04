@@ -1,3 +1,10 @@
+/**
+ * app.js
+ * Author: Harshit Kumar (24SCSE1010440)
+ * Module: State & Event Logic
+ * Responsibility: Application state, event handling, modal controls, and returned status updates.
+ */
+
 import { loadFromLocalStorage, saveToLocalStorage } from './storage.js';
 import {
   displayItems,

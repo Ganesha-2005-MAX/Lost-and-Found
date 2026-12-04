@@ -1,3 +1,10 @@
+/**
+ * storage.js
+ * Author: Harshit Kumar (24SCSE1010440)
+ * Module: State & Event Logic
+ * Responsibility: LocalStorage state persistence and initial campus sample data seeding.
+ */
+
 const STORAGE_KEY = 'campus_lost_found_items_v1';
 
 const SAMPLE_ITEMS = [
