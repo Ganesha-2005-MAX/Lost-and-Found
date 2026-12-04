@@ -1,9 +1,3 @@
-/**
- * items.js
- * Module: Components, Props & Lists (Prashant Singh)
- * Reusable item card rendering, list display, location options, and dashboard statistics.
- */
-
 const DEFAULT_IMAGE = 'assets/images/placeholder.svg';
 
 /**

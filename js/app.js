@@ -1,5 +1,3 @@
-
-
 import { loadFromLocalStorage, saveToLocalStorage } from './storage.js';
 import {
   displayItems,

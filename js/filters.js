@@ -1,10 +1,4 @@
 /**
- * filters.js
- * Module: State & Event Logic (Harshit Kumar)
- * Search and multi-criteria filtering for campus lost and found items.
- */
-
-/**
  * Search items by name or description (case-insensitive).
  * @param {Array<Object>} items
  * @param {string} query

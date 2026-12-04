@@ -1,9 +1,3 @@
-/**
- * form.js
- * Module: Forms & Validation (Ganesh)
- * Reusable Lost/Found reporting form, validation rules, and image handling.
- */
-
 const ALLOWED_IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 const MAX_IMAGE_BYTES = 2 * 1024 * 1024; // 2 MB
 
